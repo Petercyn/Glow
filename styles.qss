@@ -1,0 +1,111 @@
+QDialog#settingsWindow {
+    background-color: #F5F2FC;
+}
+
+QFrame#card {
+    background-color: #FFFFFF;
+    border: 1px solid #EAE5F2;
+    border-radius: 16px;
+}
+
+QWidget#previewPanel {
+    background-color: #EEEAF8;
+    border: 1px solid #E4DEEF;
+    border-radius: 18px;
+}
+
+QLabel {
+    color: #1E1B3A;
+    font-family: "Segoe UI Variable", "Segoe UI";
+}
+
+QLabel#windowTitle {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+QLabel#valueLabel {
+    min-width: 46px;
+    font-weight: 600;
+}
+
+QLabel#miniTitle {
+    color: #1E1B3A;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #DDD8E8;
+    border-radius: 3px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #7B5CD6;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    width: 18px;
+    height: 18px;
+    margin: -7px 0;
+    background: #FFFFFF;
+    border: 2px solid #7B5CD6;
+    border-radius: 9px;
+}
+
+QSlider#miniBrightnessSlider::groove:horizontal {
+    height: 4px;
+}
+
+QSlider#miniBrightnessSlider::handle:horizontal {
+    width: 12px;
+    height: 12px;
+    margin: -5px 0;
+    border-radius: 6px;
+}
+
+QPushButton#presetButton {
+    padding: 7px 14px;
+    background-color: #F3EFFA;
+    color: #5E3DAC;
+    border: 1px solid #E3DBF1;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+QPushButton#presetButton:hover {
+    background-color: #ECE5F8;
+}
+
+QPushButton#miniSettingsButton {
+    background-color: transparent;
+    color: #E76FAF;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+QPushButton#miniCloseButton {
+    background-color: transparent;
+    color: #68657A;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+QPushButton#miniCloseButton:hover {
+    background-color: rgba(104, 101, 122, 35);
+}
+
+QPushButton#miniSettingsButton:hover {
+    background-color: rgba(231, 111, 175, 35);
+}
+
+QWidget#floatingControls {
+    background-color: rgba(247, 250, 255, 238);
+    border: 1px solid rgba(255, 255, 255, 180);
+    border-radius: 22px;
+}
